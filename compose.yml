@@ -39,7 +39,7 @@ services:
 
   ################################################################################
 
-  cdp-node-backend-template:
+  ffc-demo-app-backend:
     build:
       context: .
       target: development
